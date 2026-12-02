@@ -5,33 +5,6 @@
 
 **Стек:** React 18, React Router 6, Context API, Firebase Auth, Cloud Firestore, Vite, vite-plugin-pwa (Workbox).
 
-## Быстрый старт
-
-```bash
-npm install
-cp .env.example .env   # вставьте ключи Firebase
-npm run dev
-```
-
-### Настройка Firebase (≈5 минут)
-1. Откройте https://console.firebase.google.com и нажмите **Add project**.
-2. **Build → Authentication → Get started → Email/Password → Enable**.
-3. **Build → Firestore Database → Create database** (production mode, любой регион).
-4. **Firestore → Rules**: вставьте содержимое `firestore.rules` и нажмите **Publish**.
-5. **Project settings → Your apps → Web (</>)**: зарегистрируйте приложение и скопируйте конфиг в `.env`.
-6. После деплоя добавьте домен (например, `xxx.vercel.app`) в **Authentication → Settings → Authorized domains**.
-
-## Деплой
-
-**Vercel:** импортируйте репозиторий, Framework — Vite, добавьте переменные `VITE_FIREBASE_*`
-в Environment Variables. Файл `vercel.json` уже настраивает SPA-маршрутизацию.
-
-**Firebase Hosting:**
-```bash
-npm run build
-npx firebase-tools login
-npx firebase-tools deploy --only hosting,firestore:rules
-```
 
 ## Структура
 
